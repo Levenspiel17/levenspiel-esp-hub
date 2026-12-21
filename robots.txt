@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://levenspiel-esp.vercel.app/sitemap.xml

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Levenspiel Family Pass — Practical AI &amp; Family Conversation Books · Levenspiel ESP</title>
+<meta name="description" content="Levenspiel Family Pass — every Levenspiel ESP book in one place: Large Print family conversation books, a practical AI guide for seniors, free QR companion sites, One Question Sunday, a seasonal gift guide, and honest review links.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://levenspiel-esp.vercel.app/">
+<meta property="og:title" content="Levenspiel Family Pass — Practical AI &amp; Family Conversation Books">
+<meta property="og:description" content="Four live books, two free QR companion sites, and one new family question every Sunday. Large Print · Real QR Companions · Levenspiel ESP.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://levenspiel-esp.vercel.app/">
+<meta property="og:image" content="https://levenspiel-esp.vercel.app/assets/books/did-we-really-1960s.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/hub.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Levenspiel Family Pass","url":"https://levenspiel-esp.vercel.app/","description":"Every Levenspiel ESP book in one place — Practical AI & Family Conversation Books, Large Print, Real QR Companions.","publisher":{"@type":"Organization","name":"Levenspiel ESP"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topband">Levenspiel ESP · <b>Family Pass</b> · Practical AI &amp; Family Conversation Books · Large Print · Real QR Companions</div>
+
+<header class="masthead">
+  <div class="wrap mast-in">
+    <a class="brand" href="index.html" aria-label="Levenspiel ESP — Family Pass home">
+      <span class="brand-mark" aria-hidden="true">L</span>
+      <span class="brand-name"><span class="bn1">Levenspiel ESP</span><span class="bn2">Family Pass</span></span>
+    </a>
+    <nav class="mainnav" aria-label="Main">
+      <ul>
+        <li><a href="#sunday">One Question Sunday</a></li>
+        <li><a href="#books">Books</a></li>
+        <li><a href="gift/">Gift Guide</a></li>
+        <li><a href="review/">Reviews</a></li>
+        <li><a href="#coming-soon">Coming Soon</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">Levenspiel ESP · Family Pass · 2026 Edition</p>
+        <h1 id="hero-title">Big-print books for <em>real family tables.</em></h1>
+        <p class="lede"><strong>Practical AI &amp; Family Conversation Books — Large Print, Real QR Companions.</strong> Four live books, two free QR companion sites, and one new family question every Sunday.</p>
+        <div class="hero-cta">
+          <a class="btn gold" href="#sunday">This week’s question →</a>
+          <a class="btn ghost" href="#books">Browse the bookshelf ↓</a>
+        </div>
+        <ul class="hero-chips" aria-label="At a glance">
+          <li class="hot">4 live books</li>
+          <li>2 free QR companions</li>
+          <li>Large Print</li>
+          <li>No sign-up · no tracking</li>
+        </ul>
+      </div>
+
+      <aside class="ticket" aria-label="Levenspiel Family Pass ticket">
+        <div class="ticket-head"><span>Admit one family</span><span>No. 2026–12</span></div>
+        <h2>Family Pass</h2>
+        <p class="admit">Admit the whole family</p>
+        <hr>
+        <dl>
+          <div><dt>Live books</dt><dd>4</dd></div>
+          <div><dt>QR companions</dt><dd>2 free</dd></div>
+          <div><dt>Coming soon</dt><dd>2 titles</dd></div>
+          <div><dt>Kindle from</dt><dd>$4.99</dd></div>
+        </dl>
+        <div class="barcode" aria-hidden="true"></div>
+        <p class="tno">LEVENSPIEL ESP · LEVENSPIEL-ESP.VERCEL.APP</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ═══════════ ONE QUESTION SUNDAY ═══════════ -->
+  <section class="section" id="sunday" aria-labelledby="sunday-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Free · Every Sunday</p>
+        <h2 id="sunday-title">One Question Sunday</h2>
+        <p class="sub">One warm question for the dinner table. Copy it and send it to your family on KakaoTalk, by text, or read it aloud — a new question lands here every Sunday.</p>
+      </div>
+
+      <article class="oq-card" id="one-question-sunday" data-src="data/questions.json" aria-labelledby="oq-question">
+        <div class="oq-rail" aria-hidden="true"><span>One Question Sunday</span></div>
+        <div class="oq-body">
+          <div class="oq-meta">
+            <span class="oq-week" id="oq-week">Week of Dec 20, 2026 · this week</span>
+            <span class="oq-theme" id="oq-theme">Holidays</span>
+          </div>
+          <p class="oq-question" id="oq-question">What was Christmas morning like at your house when you were growing up?</p>
+          <p class="oq-follow" id="oq-follow"><strong>Follow-up</strong> What smell, sound, or object do you remember first?</p>
+          <div class="btn-row">
+            <button class="btn gold" type="button" id="oq-copy">Copy question</button>
+            <button class="btn coral" type="button" id="oq-share">Copy share text (KakaoTalk / SMS)</button>
+          </div>
+          <p class="oq-copy-status" id="oq-status" role="status" aria-live="polite"></p>
+          <details class="oq-past" id="oq-past">
+            <summary>Past questions (<span id="oq-past-count">9</span>)</summary>
+            <ul class="oq-list" id="oq-list"></ul>
+          </details>
+          <noscript><p class="oq-copy-status">Turn on JavaScript to copy questions and browse past weeks — or just read the question above.</p></noscript>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════ BOOKSHELF ═══════════ -->
+  <section class="section band-cream" id="books" aria-labelledby="books-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The Bookshelf · All Live on Amazon</p>
+        <h2 id="books-title">Four live books, one pass</h2>
+        <p class="sub">Every title is on Amazon in Kindle and Paperback. Books 1 and 2 also come with a free QR companion site — just scan the QR inside the book, or tap the button here.</p>
+      </div>
+
+      <div class="books-grid">
+
+        <!-- Book 1 -->
+        <article class="book" aria-labelledby="b1-title">
+          <a class="cov" href="https://www.amazon.com/dp/B0HX3K3RJ7" target="_blank" rel="noopener" aria-label="Did We Really Do That?! — The 1960s (Large Print) on Amazon">
+            <img src="assets/books/did-we-really-1960s.jpg" alt="Book cover: Did We Really Do That?! — The 1960s (Large Print)" width="400" height="600">
+          </a>
+          <div>
+            <div class="tags"><span class="tag-series coral">Series · Book 1</span><span class="tag-series">Trivia &amp; Family Games</span></div>
+            <h3 id="b1-title">Did We Really Do That?! — The 1960s <span class="suffix">Large Print</span></h3>
+            <p class="hook">300+ Nostalgic Trivia Questions, Odd Facts &amp; Family Conversation Starters</p>
+            <p class="prices">Paperback <b>$12.99</b> · Kindle <b>$4.99</b></p>
+            <div class="btns">
+              <a class="btn gold sm" href="https://www.amazon.com/dp/B0HX3JWT6Y" target="_blank" rel="noopener">Kindle $4.99 ↗</a>
+              <a class="btn ghost sm" href="https://www.amazon.com/dp/B0HX3K3RJ7" target="_blank" rel="noopener">Paperback $12.99 ↗</a>
+              <a class="btn coral sm" href="https://did-we-really-1960s.vercel.app/?utm_source=family_pass&amp;utm_medium=hub&amp;utm_campaign=did_we_really_1960s" target="_blank" rel="noopener">Free QR companion site ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Book 2 -->
+        <article class="book" aria-labelledby="b2-title">
+          <a class="cov" href="https://www.amazon.com/dp/B0HX47GKMR" target="_blank" rel="noopener" aria-label="AI for Seniors Made Easy (Large Print) on Amazon">
+            <img src="assets/books/ai-for-seniors.jpg" alt="Book cover: AI for Seniors Made Easy (Large Print)" width="400" height="600">
+          </a>
+          <div>
+            <div class="tags"><span class="tag-series coral">Practical AI</span><span class="tag-series">Step by Step</span></div>
+            <h3 id="b2-title">AI for Seniors Made Easy <span class="suffix">Large Print</span></h3>
+            <p class="hook">A Step-by-Step Guide to Using AI Assistants Safely for Everyday Tasks, Travel, Recipes &amp; Spotting Scams</p>
+            <p class="prices">Paperback <b>$16.99</b> · Kindle <b>$9.99</b></p>
+            <div class="btns">
+              <a class="btn gold sm" href="https://www.amazon.com/dp/B0HX2TK5V9" target="_blank" rel="noopener">Kindle $9.99 ↗</a>
+              <a class="btn ghost sm" href="https://www.amazon.com/dp/B0HX47GKMR" target="_blank" rel="noopener">Paperback $16.99 ↗</a>
+              <a class="btn coral sm" href="https://ai-for-seniors-made-easy.vercel.app/?utm_source=family_pass&amp;utm_medium=hub&amp;utm_campaign=ai_for_seniors" target="_blank" rel="noopener">Free QR companion site ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Book 3 -->
+        <article class="book" aria-labelledby="b3-title">
+          <a class="cov" href="https://www.amazon.com/dp/B0HWYZDF8V" target="_blank" rel="noopener" aria-label="“Let’s Eat Sometime” Means Goodbye on Amazon">
+            <img src="assets/books/lets-eat-sometime.jpg" alt="Book cover: “Let’s Eat Sometime” Means Goodbye" width="400" height="640">
+          </a>
+          <div>
+            <div class="tags"><span class="tag-series">Everyday Korea</span><span class="tag-series">50 Short Chapters</span></div>
+            <!-- ══ PROMO · 《"Let's Eat Sometime" Means Goodbye》 Kindle FREE promotion · Dec 21–23, 2026 (PST) = until Dec 24, 2026 16:59 KST.
+                 After the promotion ends (Dec 24, 2026 KST): delete the next <p class="promo"> line. ══ -->
+            <p class="promo">🎁 FREE on Kindle Dec 21–23 (PST) · Reg. $4.99</p>
+            <h3 id="b3-title">“Let’s Eat Sometime” Means Goodbye</h3>
+            <p class="hook">50 Unwritten Rules of Everyday Korea No Guidebook Will Tell You</p>
+            <p class="prices">Kindle <b>$4.99</b> · Paperback <b>$12.99</b></p>
+            <div class="btns">
+              <a class="btn gold sm" href="https://www.amazon.com/dp/B0HWWM6YM4" target="_blank" rel="noopener">Kindle $4.99 ↗</a>
+              <a class="btn ghost sm" href="https://www.amazon.com/dp/B0HWYZDF8V" target="_blank" rel="noopener">Paperback $12.99 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Book 4 -->
+        <article class="book" aria-labelledby="b4-title">
+          <a class="cov wide" href="https://www.amazon.com/dp/B0FR9HGSWJ" target="_blank" rel="noopener" aria-label="K-POP Inc. : Music, Markets, and Soft Power on Amazon">
+            <img src="assets/books/kpop-inc.jpg" alt="Book cover: Soft Power Case Study — K-POP Inc." width="400" height="320">
+          </a>
+          <div>
+            <div class="tags"><span class="tag-series">K-Culture</span><span class="tag-series">107-Page Case Study</span></div>
+            <h3 id="b4-title">K-POP Inc. : Music, Markets, and Soft Power</h3>
+            <p class="hook">The 107-page Soft Power Case Study: how Korea turned pop into diplomatic and economic gravity — from BoA’s 2001 Oricon debut to the 2026 stadium economy.</p>
+            <p class="prices">Paperback <b>$9.99</b> · Kindle <b>$4.99</b></p>
+            <div class="btns">
+              <a class="btn gold sm" href="https://www.amazon.com/dp/B0FR4BPQ6M" target="_blank" rel="noopener">Kindle $4.99 ↗</a>
+              <a class="btn ghost sm" href="https://www.amazon.com/dp/B0FR9HGSWJ" target="_blank" rel="noopener">Paperback $9.99 ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ COMING SOON ═══════════ -->
+  <section class="section" id="coming-soon" aria-labelledby="soon-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">On the workbench</p>
+        <h2 id="soon-title">Coming soon</h2>
+        <p class="sub">The next titles in the Levenspiel ESP family. No sign-up list — bookmark this page and check back.</p>
+      </div>
+      <div class="soon-grid">
+        <article class="soon" aria-labelledby="soon1-title">
+          <p class="stamp">Coming Soon · In Production</p>
+          <h3 id="soon1-title">Did We Really Say That?! — The 1960s Word Search <span class="suffix">Large Print</span></h3>
+          <p class="sub">100 Easy-on-the-Eyes Puzzles, Each with a Memory Worth Sharing.</p>
+          <p class="note">Companion to Did We Really Do That?! — Book 1 of the series</p>
+        </article>
+        <article class="soon" aria-labelledby="soon2-title">
+          <p class="stamp">Coming Soon</p>
+          <h3 id="soon2-title">Who Knows Grandma Best?!</h3>
+          <p class="sub">300 Hilarious Questions to Find Out Who’s Really Been Listening (Large Print).</p>
+          <p class="note">A new large-print family game book · in the works</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ GIFT GUIDE TEASER ═══════════ -->
+  <section class="section band-cream" id="gift" aria-labelledby="gift-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Seasonal Gift Guide</p>
+        <h2 id="gift-title">Three ready-made gifts for the people you love</h2>
+        <p class="sub">For Mother’s Day, Father’s Day, birthdays, and family gatherings — pick a combo and we’ll show you exactly what to buy.</p>
+      </div>
+      <div class="teaser-grid">
+        <a class="teaser" href="gift/#parents">
+          <p class="tt">For Parents Learning AI</p>
+          <h3>Help them use AI safely</h3>
+          <p>AI for Seniors Made Easy (Large Print) + the free 60-prompt QR companion site.</p>
+          <span class="ttl">See the gift combo →</span>
+        </a>
+        <a class="teaser" href="gift/#grandparents">
+          <p class="tt">For Grandparents &amp; Game Night</p>
+          <h3>Bring the 1960s to the table</h3>
+          <p>Did We Really Do That?! — The 1960s + real 1960s Photo-News via QR.</p>
+          <span class="ttl">See the gift combo →</span>
+        </a>
+        <a class="teaser" href="gift/#kculture">
+          <p class="tt">For K-Culture Fans</p>
+          <h3>Korea, decoded for fun</h3>
+          <p>“Let’s Eat Sometime” Means Goodbye + K-POP Inc. : Music, Markets, and Soft Power.</p>
+          <span class="ttl">See the gift combo →</span>
+        </a>
+      </div>
+      <p style="margin:1.2rem 0 0"><a class="btn coral" href="gift/">Open the full gift guide →</a></p>
+    </div>
+  </section>
+
+  <!-- ═══════════ HONEST REVIEWS ═══════════ -->
+  <section class="section" id="review" aria-labelledby="review-title">
+    <div class="wrap">
+      <div class="strip">
+        <div>
+          <p class="st-k">Honest reviews · No rewards, ever</p>
+          <h3 id="review-title">Finished a book? Leave an honest review.</h3>
+          <p>No gift cards, no refunds, no free books in exchange for a review — just a quick link to the right Amazon page for the book you read.</p>
+        </div>
+        <a class="btn coral" href="review/">Open the honest review guide →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand">Levenspiel ESP</p>
+        <p class="foot-tag">Family Pass · Practical AI &amp; Family Conversation Books</p>
+        <p>Large Print books, real QR companions, and free family questions — built for real tables and real conversations.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#sunday">One Question Sunday</a></li>
+          <li><a href="#books">The bookshelf</a></li>
+          <li><a href="gift/">Seasonal gift guide</a></li>
+          <li><a href="review/">Honest review guide</a></li>
+          <li><a href="#coming-soon">Coming soon</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Free QR companions</h4>
+        <ul>
+          <li><a href="https://did-we-really-1960s.vercel.app/?utm_source=family_pass&amp;utm_medium=hub&amp;utm_campaign=footer" target="_blank" rel="noopener">Did We Really Do That?! — QR Photo-News ↗</a></li>
+          <li><a href="https://ai-for-seniors-made-easy.vercel.app/?utm_source=family_pass&amp;utm_medium=hub&amp;utm_campaign=footer" target="_blank" rel="noopener">AI for Seniors — Bonus Pack ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 Levenspiel ESP · <a href="https://levenspiel-esp.vercel.app/">levenspiel-esp.vercel.app</a> · Independent author site. Amazon and Kindle are trademarks of Amazon.com, Inc. or its affiliates. We never offer rewards of any kind in exchange for reviews. This site collects no personal information, sets no cookies, and uses no tracking. <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+
+<script src="assets/js/hub.js" defer></script>
+</body>
+</html>

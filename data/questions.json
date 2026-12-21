@@ -1,0 +1,70 @@
+{
+  "title": "One Question Sunday",
+  "site_url": "https://levenspiel-esp.vercel.app/",
+  "timezone": "Asia/Seoul",
+  "week_starts_on": "sunday",
+  "updated": "2026-12-22",
+  "note": "One warm family question per week. Add a new entry with the Sunday date (YYYY-MM-DD) of its week; the hub picks the latest entry on or before today. Entries are newest-last; the page sorts them itself.",
+  "questions": [
+    {
+      "week": "2026-11-01",
+      "theme": "Childhood",
+      "question": "What is one small thing from your childhood that you wish we still did today?",
+      "follow_up": "Why do you think it disappeared?"
+    },
+    {
+      "week": "2026-11-08",
+      "theme": "Music",
+      "question": "What was the very first song you remember hearing on the radio?",
+      "follow_up": "Where were you, and who was with you?"
+    },
+    {
+      "week": "2026-11-15",
+      "theme": "Family",
+      "question": "Who taught you something you still use every week — and what did they teach you?",
+      "follow_up": "Did they ever know how often you think of it?"
+    },
+    {
+      "week": "2026-11-22",
+      "theme": "Gratitude",
+      "question": "What is the best meal you have ever shared with someone you love?",
+      "follow_up": "What made it the best — the food, the company, or the day?"
+    },
+    {
+      "week": "2026-11-29",
+      "theme": "Then & Now",
+      "question": "What gadget used to feel like a miracle to you, but now seems completely ordinary?",
+      "follow_up": "What do you think your grandchildren will say the same thing about?"
+    },
+    {
+      "week": "2026-12-06",
+      "theme": "Curiosity",
+      "question": "If you could ask a wise helper one question about something in your life, what would you ask?",
+      "follow_up": "What answer would actually be useful to you?"
+    },
+    {
+      "week": "2026-12-13",
+      "theme": "Traditions",
+      "question": "What holiday tradition from your childhood would you love to bring back this year?",
+      "follow_up": "Who in the family would enjoy it most?"
+    },
+    {
+      "week": "2026-12-20",
+      "theme": "Holidays",
+      "question": "What was Christmas morning like at your house when you were growing up?",
+      "follow_up": "What smell, sound, or object do you remember first?"
+    },
+    {
+      "week": "2026-12-27",
+      "theme": "New Year",
+      "question": "What is one small wish you have for someone sitting at this table?",
+      "follow_up": "Tell them — and ask what their wish is for you."
+    },
+    {
+      "week": "2027-01-03",
+      "theme": "Future",
+      "question": "What is one thing you hope our family still does together ten years from now?",
+      "follow_up": "What is one small step we could take this month?"
+    }
+  ]
+}

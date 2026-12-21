@@ -1,0 +1,62 @@
+<!-- ═══════════════════════════════════════════════════════════════════
+  Levenspiel Family Pass — common footer banner snippet
+  ───────────────────────────────────────────────────────────────────
+  Paste this block at the bottom of any Levenspiel ESP page (right
+  before the page's <footer>, or anywhere before </body>).
+  Self-contained: inline styles only, no scripts, no tracking.
+
+  When embedding on another site, replace the SOURCE placeholder in
+  both links below so the hub knows nothing personal — only which
+  page sent the visit:
+      ?utm_source=SOURCE&utm_medium=footer_strip&utm_campaign=family_pass
+  Example: utm_source=ai_seniors_bonus  /  utm_source=did_we_really_1960s
+
+  Hub URL: https://levenspiel-esp.vercel.app/
+  ═══════════════════════════════════════════════════════════════════ -->
+<div class="lfp-strip" role="complementary" aria-label="Levenspiel Family Pass hub">
+<style>
+  .lfp-strip { box-sizing: border-box; padding: 26px 16px 4px; }
+  .lfp-strip *, .lfp-strip *::before, .lfp-strip *::after { box-sizing: border-box; }
+  .lfp-strip .lfp-card {
+    max-width: 992px; margin: 0 auto;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 22px;
+    background: #FBF6E7; color: #14213D;
+    border: 2px solid #10284A; border-left: 10px solid #CC3F22; border-radius: 14px;
+    padding: 16px 20px;
+    box-shadow: 5px 5px 0 #F0B429;
+    font-family: "Atkinson Hyperlegible", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 15px; line-height: 1.45; text-align: left;
+  }
+  .lfp-strip .lfp-k {
+    display: block; font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #CC3F22; margin-bottom: 2px;
+  }
+  .lfp-strip .lfp-t {
+    display: inline-block; font-family: Georgia, "Times New Roman", serif; font-weight: 900;
+    font-size: 20px; line-height: 1.18; color: #10284A; text-decoration: none;
+  }
+  .lfp-strip .lfp-t:hover { color: #CC3F22; text-decoration: underline; }
+  .lfp-strip .lfp-p { margin: 4px 0 0; font-size: 15px; color: #545B6B; }
+  .lfp-strip .lfp-go {
+    display: inline-block; flex: none; background: #10284A; color: #FFF7DE; text-decoration: none;
+    font-weight: 700; font-size: 15px; padding: 10px 16px; border-radius: 10px;
+    border: 2px solid #10284A; white-space: nowrap;
+  }
+  .lfp-strip .lfp-go:hover { background: #CC3F22; border-color: #9F2E16; color: #FFF7DE; }
+  .lfp-strip .lfp-go:focus-visible, .lfp-strip .lfp-t:focus-visible { outline: 3px solid #F0B429; outline-offset: 2px; }
+  @media (max-width: 640px) {
+    .lfp-strip .lfp-card { padding: 14px 15px; }
+    .lfp-strip .lfp-t { font-size: 18px; }
+    .lfp-strip .lfp-go { width: 100%; text-align: center; }
+  }
+</style>
+  <div class="lfp-card">
+    <div>
+      <span class="lfp-k">Levenspiel ESP · Family Pass</span>
+      <a class="lfp-t" href="https://levenspiel-esp.vercel.app/?utm_source=SOURCE&amp;utm_medium=footer_strip&amp;utm_campaign=family_pass">Every Levenspiel ESP book in one place</a>
+      <p class="lfp-p">4 live books · free QR companion sites · <strong>One Question Sunday</strong> — a new family question every week.</p>
+    </div>
+    <a class="lfp-go" href="https://levenspiel-esp.vercel.app/?utm_source=SOURCE&amp;utm_medium=footer_strip&amp;utm_campaign=family_pass">Open the Family Pass →</a>
+  </div>
+</div>
+<!-- ═══════════════════════════════ end Levenspiel Family Pass strip ═══════════════════════════════ -->
