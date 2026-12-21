@@ -32,6 +32,9 @@ Edit `data/questions.json` and add an entry — no build step:
   shows the latest question whose `week` is on or before today in Asia/Seoul.
 - A GitHub Action (or a scheduled task) can simply append one object to
   `questions` and commit — the site is static, so the push deploys it.
+- Entries dated after the current week are scheduled ahead: they stay hidden
+  from the "Past questions" list until their Sunday arrives, and then become
+  the current question automatically.
 - Preview any week with `/?week=2027-01-10`.
 
 ## Books (all Amazon Live)

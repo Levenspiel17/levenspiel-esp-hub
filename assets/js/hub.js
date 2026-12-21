@@ -138,7 +138,9 @@
       if (!listEl) return;
       listEl.textContent = "";
       var today = assumeWeek();
-      var qs = state.questions.slice().sort(function (a, b) { return a.week < b.week ? 1 : -1; });
+      var qs = state.questions
+        .filter(function (q) { return q.week <= today; })
+        .sort(function (a, b) { return a.week < b.week ? 1 : -1; });
       if (countEl) countEl.textContent = String(qs.length);
       qs.forEach(function (q) {
         var li = document.createElement("li");
