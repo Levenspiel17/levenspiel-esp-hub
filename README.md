@@ -43,7 +43,7 @@ Edit `data/questions.json` and add an entry — no build step:
 |---|---|---|---|---|
 | 1 | Did We Really Do That?! — The 1960s (Large Print) | $12.99 `B0HX3K3RJ7` | $4.99 `B0HX3JWT6Y` | https://did-we-really-1960s.vercel.app/ |
 | 2 | AI for Seniors Made Easy (Large Print) | $16.99 `B0HX47GKMR` | $9.99 `B0HX2TK5V9` | https://ai-for-seniors-made-easy.vercel.app/ |
-| 3 | “Let’s Eat Sometime” Means Goodbye | $12.99 `B0HWYZDF8V` | $4.99 `B0HWWM6YM4` | — |
+| 3 | “Let’s Eat Sometime” Means Goodbye | $12.99 `B0HWYZDF8V` | $4.99 `B0HWWM6YM4` | https://lets-eat-sometime.vercel.app/ |
 | 4 | K-POP Inc. : Music, Markets, and Soft Power | $9.99 `B0FR9HGSWJ` | $4.99 `B0FR4BPQ6M` | — |
 
 Coming Soon: *Did We Really Say That?! — The 1960s Word Search (Large Print)*
