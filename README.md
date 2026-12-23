@@ -9,11 +9,26 @@ A static, zero-cost, zero-tracking hub for Levenspiel ESP's books:
 
 | Path | What it is |
 |---|---|
-| `/` | Hero + ticket, **One Question Sunday**, bookshelf (4 live books + QR companion links), Coming Soon (2 slots), gift-guide teaser, honest-review card |
+| `/` | Hero + ticket, **Free Newsletter** block (top — inline Substack embed + one-click subscribe), **One Question Sunday**, bookshelf (4 live books + QR companion links), Coming Soon (2 slots), gift-guide teaser, honest-review card |
 | `/gift/` | Seasonal Gift Guide — 3 occasion-filterable combos (For Parents Learning AI · For Grandparents & Game Night · For K-Culture Fans) |
 | `/review/` | Honest Review Guide — book chooser → `https://www.amazon.com/review/create-review?asin={ASIN}` (no rewards, ever) |
 | `/data/questions.json` | One Question Sunday questions (one entry per week, keyed by its Sunday date) |
 | `/embed/family-pass-strip.html` | Self-contained footer banner snippet for the other Levenspiel ESP sites |
+
+## Free newsletter block (top of home page)
+
+Directly below the hero, `#newsletter` invites readers to *Levenspiel Magazine*
+(the free Substack newsletter: K-POP magazine, free-book alerts, quizzes and
+Korean-culture checklists — $0). It has two parts:
+
+- an inline Substack form: `https://levenspielmag.substack.com/embed` (iframe,
+  360px tall on desktop / 400px on mobile; UTM `utm_source=family_pass`)
+- a one-click button: `https://levenspielmag.substack.com/subscribe`
+
+The block is free (no paid tier, no paywall). The Substack iframe is a
+third-party embed; the footer privacy note mentions that Substack handles the
+email if a reader subscribes. To change the wording, edit the `#newsletter`
+section in `index.html` and the `.sub-*` rules in `assets/css/hub.css`.
 
 ## Updating One Question Sunday (weekly)
 
