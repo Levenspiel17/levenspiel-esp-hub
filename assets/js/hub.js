@@ -100,13 +100,24 @@
     }
   }
 
+  function defaultCopyFail() {
+    /* No clipboard and no prompt() (the Pickle mini-app blocks both):
+       point at the question text, which stays selectable for press-and-hold copy. */
+    var el = document.getElementById("oq-status");
+    if (!el) return;
+    el.textContent = "Copy isn’t available here — press and hold the question text to select and copy it.";
+    window.clearTimeout(el._t);
+    el._t = window.setTimeout(function () { el.textContent = ""; }, 3600);
+  }
+
   function copyText(text, done, fail) {
+    var onFail = fail || defaultCopyFail;
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done, function () {
-        fallbackCopy(text, done, fail || function () { window.prompt("Copy this text:", text); });
+        fallbackCopy(text, done, onFail);
       });
     } else {
-      fallbackCopy(text, done, fail || function () { window.prompt("Copy this text:", text); });
+      fallbackCopy(text, done, onFail);
     }
   }
 
