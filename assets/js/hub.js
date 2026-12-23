@@ -101,7 +101,7 @@
   }
 
   function defaultCopyFail() {
-    /* No clipboard and no prompt() (the Pickle mini-app blocks both):
+    /* No clipboard and no dialog box (the Pickle mini-app blocks both):
        point at the question text, which stays selectable for press-and-hold copy. */
     var el = document.getElementById("oq-status");
     if (!el) return;
