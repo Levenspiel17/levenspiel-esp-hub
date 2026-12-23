@@ -10,6 +10,76 @@
 (function () {
   "use strict";
 
+  /* ---------- One Question Sunday: embedded fallback ----------
+     Used only when data/questions.json cannot be fetched (the Pickle mini-app
+     cannot fetch static files). Keep in sync with data/questions.json. */
+  var OQ_FALLBACK = {
+    "title": "One Question Sunday",
+    "site_url": "https://levenspiel-esp.vercel.app/",
+    "questions": [
+      {
+        "week": "2026-11-01",
+        "theme": "Childhood",
+        "question": "What is one small thing from your childhood that you wish we still did today?",
+        "follow_up": "Why do you think it disappeared?"
+      },
+      {
+        "week": "2026-11-08",
+        "theme": "Music",
+        "question": "What was the very first song you remember hearing on the radio?",
+        "follow_up": "Where were you, and who was with you?"
+      },
+      {
+        "week": "2026-11-15",
+        "theme": "Family",
+        "question": "Who taught you something you still use every week — and what did they teach you?",
+        "follow_up": "Did they ever know how often you think of it?"
+      },
+      {
+        "week": "2026-11-22",
+        "theme": "Gratitude",
+        "question": "What is the best meal you have ever shared with someone you love?",
+        "follow_up": "What made it the best — the food, the company, or the day?"
+      },
+      {
+        "week": "2026-11-29",
+        "theme": "Then & Now",
+        "question": "What gadget used to feel like a miracle to you, but now seems completely ordinary?",
+        "follow_up": "What do you think your grandchildren will say the same thing about?"
+      },
+      {
+        "week": "2026-12-06",
+        "theme": "Curiosity",
+        "question": "If you could ask a wise helper one question about something in your life, what would you ask?",
+        "follow_up": "What answer would actually be useful to you?"
+      },
+      {
+        "week": "2026-12-13",
+        "theme": "Traditions",
+        "question": "What holiday tradition from your childhood would you love to bring back this year?",
+        "follow_up": "Who in the family would enjoy it most?"
+      },
+      {
+        "week": "2026-12-20",
+        "theme": "Holidays",
+        "question": "What was Christmas morning like at your house when you were growing up?",
+        "follow_up": "What smell, sound, or object do you remember first?"
+      },
+      {
+        "week": "2026-12-27",
+        "theme": "New Year",
+        "question": "What is one small wish you have for someone sitting at this table?",
+        "follow_up": "Tell them — and ask what their wish is for you."
+      },
+      {
+        "week": "2027-01-03",
+        "theme": "Future",
+        "question": "What is one thing you hope our family still does together ten years from now?",
+        "follow_up": "What is one small step we could take this month?"
+      }
+    ]
+  };
+
   /* ---------- copy helper ---------- */
   function fallbackCopy(text, done, fail) {
     var ta = document.createElement("textarea");
@@ -207,24 +277,31 @@
       });
     }
 
+    function applyData(data) {
+      state.questions = (data.questions || []).filter(function (q) { return q && q.week && q.question; });
+      state.siteUrl = data.site_url || state.siteUrl;
+      state.title = data.title || state.title;
+
+      var params = new URLSearchParams(window.location.search);
+      var weekParam = params.get("week");
+      var targetWeek = weekParam && /^\d{4}-\d{2}-\d{2}$/.test(weekParam) ? weekParam : assumeWeek();
+      var q = pickFor(targetWeek);
+      renderCurrent(q);
+      renderPast();
+    }
+
     var src = root.getAttribute("data-src") || "../data/questions.json";
     fetch(src, { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function (data) {
-        state.questions = (data.questions || []).filter(function (q) { return q && q.week && q.question; });
-        state.siteUrl = data.site_url || state.siteUrl;
-        state.title = data.title || state.title;
-
-        var params = new URLSearchParams(window.location.search);
-        var weekParam = params.get("week");
-        var targetWeek = weekParam && /^\d{4}-\d{2}-\d{2}$/.test(weekParam) ? weekParam : assumeWeek();
-        var q = pickFor(targetWeek);
-        renderCurrent(q);
-        renderPast();
-      })
+      .then(applyData)
       .catch(function () {
-        /* Static fallback in the HTML already shows this week's question. */
-        if (pastWrap) pastWrap.hidden = true;
+        /* fetch is unavailable inside the Pickle mini-app (and on file://):
+           fall back to the questions embedded in this script. */
+        if (OQ_FALLBACK && OQ_FALLBACK.questions && OQ_FALLBACK.questions.length) {
+          applyData(OQ_FALLBACK);
+        } else if (pastWrap) {
+          pastWrap.hidden = true;
+        }
       });
   }
 
