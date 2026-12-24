@@ -64,13 +64,12 @@ When the Word Search book goes live on Dec 27, replace the disabled
 
 Coming Soon section: only *Who Knows Grandma Best?!* remains there.
 
-### PROMO badge (remove after the free promotion)
+### PROMO badge (removed)
 
-“Let’s Eat Sometime” Means Goodbye is FREE on Kindle Dec 21–23, 2026 (PST) =
-until **Dec 24, 2026 16:59 KST**. The badge lives in `index.html`
-(now on the Book 1 card) and `gift/index.html` inside clearly marked `PROMO`
-HTML comments — delete the single `<p class="promo">…</p>` line (or the small
-FREE tag on the gift page) when the promotion ends. The CSS classes can stay.
+The Kindle FREE promotion for “Let’s Eat Sometime” Means Goodbye (Dec 21–23, 2026 PST,
+until Dec 24, 2026 16:59 KST) has ended. The `<p class="promo">…</p>` badge on the Book 1
+card in `index.html` and the FREE tag in `gift/index.html` were removed. The `.promo`
+CSS rule in `assets/css/hub.css` stays (unused).
 
 ## Updating One Question Sunday (weekly)
 
