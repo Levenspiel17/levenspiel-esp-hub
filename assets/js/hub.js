@@ -353,8 +353,21 @@
     function update() {
       var o = sel.options[sel.selectedIndex];
       var title = o ? o.getAttribute("data-title") : "";
-      if (k && o && o.getAttribute("data-kindle")) k.href = "https://www.amazon.com/review/create-review?asin=" + o.getAttribute("data-kindle");
-      if (p && o && o.getAttribute("data-paperback")) p.href = "https://www.amazon.com/review/create-review?asin=" + o.getAttribute("data-paperback");
+      var kindle = o ? o.getAttribute("data-kindle") : "";
+      var paperback = o ? o.getAttribute("data-paperback") : "";
+      if (k && kindle) k.href = "https://www.amazon.com/review/create-review?asin=" + kindle;
+      if (p) {
+        /* a title with no linked paperback edition hides the paperback button */
+        if (paperback) {
+          p.href = "https://www.amazon.com/review/create-review?asin=" + paperback;
+          p.hidden = false;
+          p.style.display = "";
+        } else {
+          p.hidden = true;
+          p.style.display = "none";
+          p.removeAttribute("href");
+        }
+      }
       if (label) label.textContent = title ? "You chose: " + title : "";
     }
     sel.addEventListener("change", update);

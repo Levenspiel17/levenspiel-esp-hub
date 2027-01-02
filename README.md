@@ -39,15 +39,15 @@ in `index.html` and the `.sub-*` rules in `assets/css/hub.css`.
 Each card has: cover, description, a **free QR preview** panel (QR PNG +
 preview summary + link) and two buttons — `Try Free Preview ↗` (the book's
 Vercel preview site) and `Buy on Amazon ↗` (Kindle edition; Book 4 shows a
-disabled `Coming Dec 27` chip instead).
+disabled `Coming soon` chip instead).
 
 | # | Book | Card id | Cover (`assets/books/`) | QR (`assets/qr/`) → Vercel preview | Amazon (Kindle / Paperback) |
 |---|---|---|---|---|---|
 | 1 | “Let’s Eat Sometime” Means Goodbye | `book-lets-eat` | `lets-eat-sometime.jpg` (v3a-final, 400×600) | `lets-eat.png` → https://lets-eat-sometime.vercel.app/ | `B0HWWM6YM4` / `B0HWYZDF8V` · $4.99 / $12.99 |
 | 2 | AI for Seniors Made Easy (Large Print) | `book-ai-seniors` | `ai-for-seniors.jpg` (400×600) | `ai-seniors.png` → https://ai-for-seniors-made-easy.vercel.app/ | `B0HX2TK5V9` / `B0HX47GKMR` · $9.99 / $16.99 |
 | 3 | Did We Really Do That?! — The 1960s (Large Print) | `book-1960s` | `did-we-really-1960s.jpg` (400×600) | `did-we-really-1960s.png` → https://did-we-really-1960s.vercel.app/ | `B0HX3JWT6Y` / `B0HX3K3RJ7` · $4.99 / $12.99 |
-| — | K-POP Inc. : Music, Markets, and Soft Power — 2027 Updated Edition | `book-kpop` | `kpop-inc.jpg` (2027 cover, 400×640) | `kpop-inc-daily.png` → https://kpop-inc-daily.vercel.app/ | `B0FR4BPQ6M` / `B0FR9HGSWJ` · $4.99 / $9.99 |
-| 4 | Did We Really Say That?! — The 1960s Word Search (Large Print) — **arriving Dec 27, 2026** | `book-word-search` | `wordsearch-1960s.jpg` (400×600) | `wordsearch-1960s.png` → https://did-we-really-wordsearch.vercel.app/ | Coming Dec 27 |
+| — | K-POP Inc. : Music, Markets, and Soft Power — 2027 Updated Edition | `book-kpop` | `kpop-inc.jpg` (2027 cover, 400×640) | `kpop-inc-daily.png` → https://kpop-inc-daily.vercel.app/ | `B0FR4BPQ6M` · $4.99 (Kindle only on the site — the paperback link was removed 2027-01-02) |
+| 4 | Did We Really Say That?! — The 1960s Word Search (Large Print) — **coming soon** | `book-word-search` | `wordsearch-1960s.jpg` (400×600) | `wordsearch-1960s.png` → https://did-we-really-wordsearch.vercel.app/ | Coming soon |
 
 QR codes are generated with `qrcode` (ERROR_CORRECT_M, box_size 14, border 4,
 518–574 px) and were decoded with `cv2.QRCodeDetector` + `zxingcpp` against the
@@ -58,8 +58,8 @@ import qrcode
 img = qrcode.make("https://lets-eat-sometime.vercel.app/")  # then decode-verify
 ```
 
-When the Word Search book goes live on Dec 27, replace the disabled
-`<span class="btn off sm">Coming Dec 27</span>` in `index.html` with a
+When the Word Search book goes live, replace the disabled
+`<span class="btn off sm">Coming soon</span>` in `index.html` with a
 `Buy on Amazon ↗` link (`href="https://www.amazon.com/dp/{ASIN}"`).
 
 Coming Soon section: only *Who Knows Grandma Best?!* remains there.
